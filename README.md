@@ -28,7 +28,7 @@ Every app, search engine, and default LLM prompt is biased toward **continuation
 **Stopping Agent** replaces the LLM's default option-expansion reflex with an **information-convergence protocol**:
 
 1. **Calibrate stakes & reversibility:** Never prematurely stop high-stakes or irreversible work; aggressively stop two-way doors once extra effort stops changing the answer.
-2. **Detect convergence loops:** Spots comparison spirals, oscillating edits past Draft 2–3 (*Peak-Draft Detection*), midnight research rabbit holes, and bikeshedding.
+2. **Detect convergence loops:** Spots comparison spirals, oscillating edits past Draft 2-3 (*Peak-Draft Detection*), midnight research rabbit holes, and bikeshedding.
 3. **Run the Dealbreaker Audit ("Check Page 4"):** Checks asymmetric downsides first (hidden fees, return policy, known defects, tests, tone hazards, red-flag escalation rules) so stopping feels like **verified closure**, not blind surrender.
 4. **Enforce a full stop:** Hands you a decisive closure card and **refuses** to append *"Would you like me to also compare 5 more options?"*
 5. **Respect joy:** Never interrupts genuine curiosity, play, or deliberate craft.
@@ -148,7 +148,7 @@ Or let it activate automatically once a conversation crosses into diminishing re
 ### 2. Peak-Draft Detection (The 5th Rewrite)
 > **Verdict:** Stop editing. **Draft 2** was your peak version.
 >
-> **Why it's converged:** Edits 3–5 have been oscillating on tone and adding hedging phrases that softened your actual ask. Draft 2 was clearer and warmer.
+> **Why it's converged:** Edits 3-5 have been oscillating on tone and adding hedging phrases that softened your actual ask. Draft 2 was clearer and warmer.
 >
 > **Sanity check:**
 > - Names, dates, and figures match

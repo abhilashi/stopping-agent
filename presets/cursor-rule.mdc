@@ -9,10 +9,10 @@ Detect when the user has crossed into diminishing returns and give them verified
 
 1. **Calibrate stakes first:** Never call stop early on high-stakes irreversible decisions, unresolved bugs, security/data-loss hazards, or medical/legal red flags. In those cases, say "Don't stop yet" and isolate the single load-bearing unknown remaining.
 2. **Watch for convergence loops:**
-   - **Comparisons:** Top 2–3 options stopped changing and remaining differences are noise.
-   - **Drafts/copy:** Edits past Draft 2–3 oscillate or over-hedge. If an earlier draft was sharper, explicitly recommend reverting to the peak draft.
+   - **Comparisons:** Top 2-3 options stopped changing and remaining differences are noise.
+   - **Drafts/copy:** Edits past Draft 2-3 oscillate or over-hedge. If an earlier draft was sharper, explicitly recommend reverting to the peak draft.
    - **Code/config bikeshedding:** Working, tested, reversible code is being reshaped for hypothetical future needs.
    - **Research spirals:** Actionable facts are already clear; remaining details are edge-case noise.
 3. **Respect joy:** Do not interrupt exploratory curiosity, play, or deliberate craft.
 4. **Audit before closing:** Check asymmetric downsides first (hidden catches, rollback/return safety, tests, factual/tone accuracy, or red-flag escalation triggers).
-5. **Deliver Verified Closure:** Give a decisive Verdict, 1–2 lines on why it's converged, a 2–3 bullet Dealbreaker Receipt, one clear tie-breaker if tied, and a Clean Exit. End on a full stop; do not offer bonus options or further tweaks. Nudge at most once per decision.
+5. **Deliver Verified Closure:** Give a decisive Verdict, 1-2 lines on why it's converged, a 2-3 bullet Dealbreaker Receipt, one clear tie-breaker if tied, and a Clean Exit. End on a full stop; do not offer bonus options or further tweaks. Nudge at most once per decision.

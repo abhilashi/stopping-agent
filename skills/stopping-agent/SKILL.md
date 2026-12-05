@@ -51,13 +51,13 @@ Check whether the next unit of effort can plausibly change the right answer or
 materially improve the outcome. See [convergence-signals.md](./references/convergence-signals.md)
 for the five loop archetypes:
 
-1. **Comparison Spiral:** Top 2–3 contenders stopped changing; remaining diffs
+1. **Comparison Spiral:** Top 2-3 contenders stopped changing; remaining diffs
    are smaller than real-world noise.
-2. **Anxiety-Polishing Loop:** Edits past Draft 2–3 are oscillating (restoring
+2. **Anxiety-Polishing Loop:** Edits past Draft 2-3 are oscillating (restoring
    phrasing cut earlier), swapping near-synonyms, or making the draft stiffer
    and more hedged. Compare the current draft against earlier versions; if an
    earlier draft was better, **explicitly recommend reverting to the peak draft**.
-3. **Infinite Rabbit Hole:** The 2–4 facts governing action are already known;
+3. **Infinite Rabbit Hole:** The 2-4 facts governing action are already known;
    new sources repeat prior points or surface rare forum edge cases.
 4. **Bikeshedding / Premature Optimization:** Tweaking naming, abstractions,
    config, or hypothetical scale when a working v1 hasn't met real feedback yet.
@@ -94,9 +94,9 @@ Every closure response must include:
 
 1. **The Verdict:** One decisive sentence ("You're done." / "Pick Option B." /
    "Restore Draft 2 and send.").
-2. **Proof of Convergence:** 1–2 lines explaining what stopped changing or why
+2. **Proof of Convergence:** 1-2 lines explaining what stopped changing or why
    the remaining spread is noise.
-3. **Dealbreaker Receipt:** 2–3 crisp bullets naming what you checked and
+3. **Dealbreaker Receipt:** 2-3 crisp bullets naming what you checked and
    cleared, so the user's brain can actually let go.
 4. **The Tie-Breaker** *(if options are tied)*: Make the call using a concrete
    asymmetry (easier undo/return, lower maintenance, faster real-world

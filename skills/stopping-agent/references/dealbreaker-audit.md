@@ -47,7 +47,7 @@ If all four pass, stop refactoring and ship.
 
 ### 4. Research, Health, Repairs & Troubleshooting
 Verify the escalation boundary:
-- **Load-bearing facts:** Have the 2–4 facts that determine the next action
+- **Load-bearing facts:** Have the 2-4 facts that determine the next action
   already been established?
 - **Red-flag threshold:** State clearly the exact concrete sign that *would*
   justify reopening research or calling a professional ("Stop reading now.

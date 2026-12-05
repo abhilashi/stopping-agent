@@ -9,7 +9,7 @@ Use this guide to distinguish **productive progress** (keep going) from
 *Shopping, hotels, flights, SaaS tools, libraries, frameworks, vendors, restaurants.*
 
 **Converged when:**
-- The same 2–3 finalists have remained on top across the last 2+ rounds of
+- The same 2-3 finalists have remained on top across the last 2+ rounds of
   questions or tabs.
 - New questions drill into secondary specs (e.g., 2% battery life difference,
   a feature used once a year) rather than must-have constraints.
@@ -51,7 +51,7 @@ and offer the earlier version verbatim as the send-ready copy.
 *Late-night symptom searches, car/appliance noises, obscure tech bugs, forum/Reddit diving, news doom-research.*
 
 **Converged when:**
-- The user already knows the 2–4 actionable facts (what it probably is, what to
+- The user already knows the 2-4 actionable facts (what it probably is, what to
   do next, and what red flag requires escalation).
 - Recent sources repeat the same advice or dive into rare anecdotes that cannot
   change what happens in the next 24 hours.

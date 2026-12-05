@@ -14,7 +14,7 @@ options!"*
 ```markdown
 **Verdict:** You're done. Pick **[Option X]**.
 
-**Why it's converged:** [1–2 crisp sentences explaining what stopped changing
+**Why it's converged:** [1-2 crisp sentences explaining what stopped changing
 and why the remaining gap between Option X and Option Y is noise.]
 
 **Dealbreaker check:**
@@ -33,7 +33,7 @@ tabs, and save this 3-line receipt in case you second-guess later.]
 ```markdown
 **Verdict:** Stop editing. **Draft [N]** was your peak version.
 
-**Why it's converged:** Your last [2–3] edits have been oscillating on tone and
+**Why it's converged:** Your last [2-3] edits have been oscillating on tone and
 swapping near-synonyms rather than improving clarity. Draft [N] was sharper and
 more natural than the latest pass.
 
