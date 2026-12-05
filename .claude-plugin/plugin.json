@@ -1,0 +1,20 @@
+{
+  "name": "stopping-agent",
+  "version": "1.0.0",
+  "description": "Detects diminishing returns across decisions, drafts, code, and research rabbit holes, audits for hidden dealbreakers, and delivers verified closure.",
+  "author": {
+    "name": "abhilashi",
+    "url": "https://github.com/abhilashi"
+  },
+  "homepage": "https://github.com/abhilashi/stopping-agent",
+  "repository": "https://github.com/abhilashi/stopping-agent",
+  "license": "MIT",
+  "keywords": [
+    "stopping-agent",
+    "agent-skill",
+    "decision-making",
+    "verified-closure",
+    "convergence",
+    "productivity"
+  ]
+}

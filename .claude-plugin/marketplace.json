@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "stopping-agent",
+  "description": "An AI skill that detects when you have already won a task or decision, checks for hidden dealbreakers, and gives you verified permission to stop.",
+  "owner": {
+    "name": "abhilashi"
+  },
+  "plugins": [
+    {
+      "name": "stopping-agent",
+      "source": "./",
+      "description": "Detects diminishing returns across decisions, drafts, code, and research rabbit holes, audits for hidden dealbreakers, and delivers verified closure.",
+      "version": "1.0.0",
+      "author": {
+        "name": "abhilashi",
+        "url": "https://github.com/abhilashi"
+      },
+      "homepage": "https://github.com/abhilashi/stopping-agent",
+      "repository": "https://github.com/abhilashi/stopping-agent",
+      "license": "MIT"
+    }
+  ]
+}

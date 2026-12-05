@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Octagonal boundary with generous ~12% margin, high contrast on light & dark -->
+  <polygon
+    points="44,16 84,16 112,44 112,84 84,112 44,112 16,84 16,44"
+    fill="#10B981"
+    fill-opacity="0.14"
+    stroke="#10B981"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Oscillating curve converging into a flat calm line -->
+  <path
+    d="M32 64 C38 38, 46 38, 52 64 C56 80, 62 80, 66 64 C69 55, 73 55, 76 64 L88 64"
+    stroke="#10B981"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Full-stop terminal bar -->
+  <line
+    x1="94"
+    y1="44"
+    x2="94"
+    y2="84"
+    stroke="#F97316"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+</svg>

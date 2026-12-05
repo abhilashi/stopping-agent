@@ -1,0 +1,18 @@
+{
+  "name": "stopping-agent",
+  "displayName": "Stopping Agent",
+  "version": "1.0.0",
+  "description": "Detects when you have already won a decision, draft, or research rabbit hole, verifies no hidden dealbreakers remain, and hands you verified closure.",
+  "author": {
+    "name": "abhilashi",
+    "url": "https://github.com/abhilashi"
+  },
+  "homepage": "https://github.com/abhilashi/stopping-agent",
+  "repository": "https://github.com/abhilashi/stopping-agent",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Am I done with this, or is there still a real reason to keep going?",
+    "Compare my latest draft against earlier versions — am I improving it or just polishing nerves?",
+    "Check my shortlist for hidden dealbreakers, break the tie, and tell me when to close the tabs"
+  ]
+}
