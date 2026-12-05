@@ -89,7 +89,7 @@ and offer the earlier version verbatim as the send-ready copy.
 - Multiple small undecided items are draining background mental RAM despite
   each taking under 2 minutes to settle.
 
-**Best move:** Resolve in a single sweep — make one clean default call, archive
+**Best move:** Resolve in a single sweep: make one clean default call, archive
 the discarded links/notes as a 3-line receipt, and clear the workspace.
 
 ---

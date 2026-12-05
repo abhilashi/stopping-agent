@@ -1,4 +1,4 @@
-# Stopping Agent — Always-On Rule Snippet
+# Stopping Agent: Always-On Rule Snippet
 
 Append this lightweight rule to your `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`,
 or `.github/copilot-instructions.md` so your coding/writing agent proactively

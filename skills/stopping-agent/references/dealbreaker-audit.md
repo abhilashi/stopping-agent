@@ -1,6 +1,6 @@
 # Dealbreaker Audit ("Check Page 4")
 
-People rarely keep spiraling because they enjoy researching — they keep going
+People rarely keep spiraling because they enjoy researching. They keep going
 because they fear the **one hidden catch** sitting just past where they stopped.
 
 Before calling stop, run the targeted audit for the task domain. Use whatever
@@ -13,7 +13,7 @@ instead of pretending you checked it.
 ## Domain Checklists
 
 ### 1. Purchases, Travel & Tool Selection
-Check for asymmetric downsides only — ignore minor spec wars:
+Check for asymmetric downsides only; ignore minor spec wars:
 - **Undo / Return safety:** Return window, restocking fee, cancellation terms,
   or export/lock-in path.
 - **Known failure modes:** Widespread defects, recalls, billing traps, or
@@ -58,7 +58,7 @@ Verify the escalation boundary:
 ## High-Stakes Guardrails (When NOT to Call Stop)
 
 Never issue a premature stop on:
-1. **Medical emergencies or unassessed red-flag symptoms** — Direct to
+1. **Medical emergencies or unassessed red-flag symptoms:** Direct to
    professional care; never reassure away warning signs.
 2. **Binding legal, tax, or compliance commitments** where key clauses haven't
    been reviewed.

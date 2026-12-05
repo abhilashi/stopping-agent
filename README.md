@@ -5,7 +5,8 @@
 <h1 align="center">stopping-agent</h1>
 
 <p align="center">
-  <strong>An installable LLM skill that detects when you have already won a decision, draft, build, or rabbit hole — verifies you didn't miss a hidden catch — and gives you permission to stop.</strong>
+  <strong>Information convergence for your LLMs.</strong><br />
+  An installable skill that detects when extra effort can no longer improve a decision, draft, build, or research thread, checks for hidden dealbreakers, and gives you verified permission to stop.
 </p>
 
 <p align="center">
@@ -22,15 +23,15 @@ npx skills add abhilashi/stopping-agent
 
 ## Why This Exists
 
-Every app, search engine, and default LLM prompt is biased toward **continuation** (*"Here are 7 more options to consider!"*). Historically, the physical world gave you natural stopping cues — the store closed, the catalog ended. Now information is infinite, so you end up with 26 tabs open comparing headphones, rewriting a 4-sentence email for the fifth time, or bikeshedding code that already passes tests.
+Every app, search engine, and default LLM prompt is biased toward **continuation** (*"Here are 7 more options to consider!"*). Historically, the physical world gave you natural stopping cues: the store closed, the catalog ended. Now information is infinite, so you end up with 26 tabs open comparing headphones, rewriting a 4-sentence email for the fifth time, or bikeshedding code that already passes tests.
 
 **Stopping Agent** replaces the LLM's default option-expansion reflex with an **information-convergence protocol**:
 
-1. **Calibrate stakes & reversibility** — Never prematurely stop high-stakes or irreversible work; aggressively stop two-way doors once extra effort stops changing the answer.
-2. **Detect convergence loops** — Spots comparison spirals, oscillating edits past Draft 2–3 (*Peak-Draft Detection*), midnight research rabbit holes, and bikeshedding.
-3. **Run the Dealbreaker Audit ("Check Page 4")** — Checks asymmetric downsides first (hidden fees, return policy, known defects, tests, tone hazards, red-flag escalation rules) so stopping feels like **verified closure**, not blind surrender.
-4. **Enforce a full stop** — Hands you a decisive closure card and **refuses** to append *"Would you like me to also compare 5 more options?"*
-5. **Respect joy** — Never interrupts genuine curiosity, play, or deliberate craft.
+1. **Calibrate stakes & reversibility:** Never prematurely stop high-stakes or irreversible work; aggressively stop two-way doors once extra effort stops changing the answer.
+2. **Detect convergence loops:** Spots comparison spirals, oscillating edits past Draft 2–3 (*Peak-Draft Detection*), midnight research rabbit holes, and bikeshedding.
+3. **Run the Dealbreaker Audit ("Check Page 4"):** Checks asymmetric downsides first (hidden fees, return policy, known defects, tests, tone hazards, red-flag escalation rules) so stopping feels like **verified closure**, not blind surrender.
+4. **Enforce a full stop:** Hands you a decisive closure card and **refuses** to append *"Would you like me to also compare 5 more options?"*
+5. **Respect joy:** Never interrupts genuine curiosity, play, or deliberate craft.
 
 ---
 
@@ -123,7 +124,7 @@ Skills trigger on demand (or when the model recognizes the pattern). If you want
 
 Either ask explicitly:
 - *"Am I done with this, or is there still a real reason to keep going?"*
-- *"Compare my latest draft against earlier versions — am I improving it or polishing nerves?"*
+- *"Compare my latest draft against earlier versions: am I improving it or polishing nerves?"*
 - *"Check my shortlist for hidden dealbreakers, break the tie, and tell me when to close the tabs."*
 
 Or let it activate automatically once a conversation crosses into diminishing returns.
@@ -133,7 +134,7 @@ Or let it activate automatically once a conversation crosses into diminishing re
 ## What It Looks Like
 
 ### 1. Verified Closure (The 26-Tab Spiral)
-> **Verdict:** You're done — pick **Hotel B**.
+> **Verdict:** You're done. Pick **Hotel B**.
 >
 > **Why it's converged:** Your last four comparisons haven't changed the top two, and the remaining spread is $12 and a 3-minute walk.
 >
@@ -145,7 +146,7 @@ Or let it activate automatically once a conversation crosses into diminishing re
 > **Clean exit:** Book Hotel B, close the other tabs, and keep this receipt in case you second-guess later.
 
 ### 2. Peak-Draft Detection (The 5th Rewrite)
-> **Verdict:** Stop editing — **Draft 2** was your peak version.
+> **Verdict:** Stop editing. **Draft 2** was your peak version.
 >
 > **Why it's converged:** Edits 3–5 have been oscillating on tone and adding hedging phrases that softened your actual ask. Draft 2 was clearer and warmer.
 >
@@ -157,7 +158,7 @@ Or let it activate automatically once a conversation crosses into diminishing re
 > **Clean exit:** Restore Draft 2 above and hit send.
 
 ### 3. Don't Stop Yet (High-Stakes Guardrail)
-> **Verdict:** Don't stop yet — **one thing** can still flip this.
+> **Verdict:** Don't stop yet. **One thing** can still flip this.
 >
 > **What's already settled (stop revisiting these):**
 > - Migration timing and schema structure are sound
